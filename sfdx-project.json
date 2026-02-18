@@ -1,0 +1,11 @@
+{
+  "name": "Salesforce toolbox",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "65.0",
+  "packageDirectories": [
+    {
+      "path": "force-app",
+      "default": true
+    }
+  ]
+}

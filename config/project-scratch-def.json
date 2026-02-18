@@ -1,0 +1,25 @@
+{
+    "orgName": "Toolbox",
+    "country": "US",
+    "edition": "Developer",
+    "language": "en_US",
+    "hasSampleData": false,
+    "features": [
+        "DebugApex",
+        "EnableSetPasswordInApi"
+    ],
+    "settings": {
+        "lightningExperienceSettings": {
+            "enableS1DesktopEnabled": true
+        },
+        "mobileSettings": {
+            "enableS1EncryptedStoragePref2": false
+        },
+        "userManagementSettings": {
+            "enableNewProfileUI": true
+        },
+        "chatterSettings": {
+            "enableChatter": true
+        }
+    }
+}
